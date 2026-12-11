@@ -1,0 +1,22 @@
+{
+  "name": "property-pros-ai",
+  "displayName": "Property Pros AI",
+  "version": "1.0.0",
+  "description": "Connect Property Pros AI, a real estate CRM, to your AI assistant. Ask about leads, contacts, deals and tasks, and get follow-up drafts you approve.",
+  "author": {
+    "name": "Aurum Transfers Limited",
+    "url": "https://propertyprosrated.com"
+  },
+  "homepage": "https://propertyprosrated.com/ai-assistants/",
+  "repository": "https://github.com/PropertyProsRated/property-pros-ai-plugin",
+  "license": "MIT",
+  "keywords": [
+    "real-estate",
+    "crm",
+    "realtor",
+    "leads",
+    "follow-up",
+    "property-pros-ai"
+  ],
+  "mcpServers": "./.mcp.json"
+}

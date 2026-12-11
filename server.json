@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.propertyprosrated/property-pros-ai",
+  "title": "Property Pros AI",
+  "description": "Real estate CRM connector: ask your AI assistant about leads, contacts, deals and follow-up drafts.",
+  "version": "1.0.0",
+  "websiteUrl": "https://propertyprosrated.com/ai-assistants/",
+  "repository": {
+    "url": "https://github.com/PropertyProsRated/property-pros-ai-plugin",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://crm.propertyprosrated.com/brand/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    },
+    {
+      "src": "https://crm.propertyprosrated.com/brand/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://crm.propertyprosrated.com/mcp"
+    }
+  ]
+}

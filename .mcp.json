@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "property-pros-ai": {
+      "type": "http",
+      "url": "https://crm.propertyprosrated.com/mcp"
+    }
+  }
+}
